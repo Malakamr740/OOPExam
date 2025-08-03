@@ -1,0 +1,192 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|c:\\users\\malakamr740\\source\\repos\\routeexamoop\u0026c#basics\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|solutionrelative:subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|c:\\users\\malakamr740\\source\\repos\\routeexamoop\u0026c#basics\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|solutionrelative:answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|c:\\users\\malakamr740\\source\\repos\\routeexamoop\u0026c#basics\\validations\\validation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|solutionrelative:validations\\validation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|c:\\users\\malakamr740\\source\\repos\\routeexamoop\u0026c#basics\\questions\\trueorfalse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|solutionrelative:questions\\trueorfalse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|c:\\users\\malakamr740\\source\\repos\\routeexamoop\u0026c#basics\\questions\\mcq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|solutionrelative:questions\\mcq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|c:\\users\\malakamr740\\source\\repos\\routeexamoop\u0026c#basics\\questions\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|solutionrelative:questions\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|c:\\users\\malakamr740\\source\\repos\\routeexamoop\u0026c#basics\\exams\\practicalexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|solutionrelative:exams\\practicalexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|c:\\users\\malakamr740\\source\\repos\\routeexamoop\u0026c#basics\\exams\\finalexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|solutionrelative:exams\\finalexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|c:\\users\\malakamr740\\source\\repos\\routeexamoop\u0026c#basics\\exams\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|solutionrelative:exams\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|c:\\users\\malakamr740\\source\\repos\\routeexamoop\u0026c#basics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DFC75E0-303D-4399-AA8B-217A59114987}|RouteExamOOP\u0026C#Basics.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAAGgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:21:22.626Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TrueorFalse.cs",
+              "DocumentMoniker": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Questions\\TrueorFalse.cs",
+              "RelativeDocumentMoniker": "Questions\\TrueorFalse.cs",
+              "ToolTip": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Questions\\TrueorFalse.cs",
+              "RelativeToolTip": "Questions\\TrueorFalse.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwCkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T21:57:13.614Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Subject.cs",
+              "RelativeDocumentMoniker": "Subject.cs",
+              "ToolTip": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Subject.cs*",
+              "RelativeToolTip": "Subject.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T20:26:28.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Answer.cs",
+              "DocumentMoniker": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Answer.cs",
+              "RelativeDocumentMoniker": "Answer.cs",
+              "ToolTip": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Answer.cs",
+              "RelativeToolTip": "Answer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T20:25:00.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FinalExam.cs",
+              "DocumentMoniker": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Exams\\FinalExam.cs",
+              "RelativeDocumentMoniker": "Exams\\FinalExam.cs",
+              "ToolTip": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Exams\\FinalExam.cs",
+              "RelativeToolTip": "Exams\\FinalExam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T19:43:13.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MCQ.cs",
+              "DocumentMoniker": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Questions\\MCQ.cs",
+              "RelativeDocumentMoniker": "Questions\\MCQ.cs",
+              "ToolTip": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Questions\\MCQ.cs",
+              "RelativeToolTip": "Questions\\MCQ.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T19:20:20.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Questions\\Question.cs",
+              "RelativeDocumentMoniker": "Questions\\Question.cs",
+              "ToolTip": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Questions\\Question.cs",
+              "RelativeToolTip": "Questions\\Question.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAAC4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T21:56:36.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Exams\\Exam.cs",
+              "RelativeDocumentMoniker": "Exams\\Exam.cs",
+              "ToolTip": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Exams\\Exam.cs",
+              "RelativeToolTip": "Exams\\Exam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T20:56:47.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Validation.cs",
+              "DocumentMoniker": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Validations\\Validation.cs",
+              "RelativeDocumentMoniker": "Validations\\Validation.cs",
+              "ToolTip": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Validations\\Validation.cs",
+              "RelativeToolTip": "Validations\\Validation.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAAEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T00:00:54.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PracticalExam.cs",
+              "DocumentMoniker": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Exams\\PracticalExam.cs",
+              "RelativeDocumentMoniker": "Exams\\PracticalExam.cs",
+              "ToolTip": "C:\\Users\\MalakAmr740\\source\\repos\\RouteExamOOP\u0026C#Basics\\Exams\\PracticalExam.cs*",
+              "RelativeToolTip": "Exams\\PracticalExam.cs*",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T10:42:26.967Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
